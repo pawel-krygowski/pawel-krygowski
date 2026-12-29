@@ -26,7 +26,7 @@ Alongside my work, I independently create digital media, developing skills in vi
 | Repository | Description | Status |
 | --- | --- | --- |
 | [Book Management exercise](https://github.com/pawel-krygowski/January2024_technical-starter-main-2) | ASP.NET Core MVC, C#, Entity Framework Core and SQLite; book catalogue operations | Historical learning exercise |
-| [Technical starter](https://github.com/pawel-krygowski/January2024_technical-starter) | Original MVC starter solution retained for reference | Historical starter material |
+| [Technical starter](https://github.com/pawel-krygowski/January2024_technical-starter) | Forked MVC starter solution retained for reference; upstream attribution in README | Learning reference |
 
 These repositories are educational snapshots, not production applications. Future independent projects will be documented here when completed.
 
@@ -39,4 +39,4 @@ These repositories are educational snapshots, not production applications. Futur
 
 ## Connect
 
-For my professional background, education and verified experience, visit my [LinkedIn profile](https://www.linkedin.com/in/pawel-krygowski/).
+For my professional background, education and qualifications, visit my [LinkedIn profile](https://www.linkedin.com/in/pawel-krygowski/).
