@@ -2,17 +2,15 @@
 
 # Paweł Krygowski
 
-**Logistics & Warehouse Operations · Technology · Continuous Learning**
+**Warehouse Operations | Software Development Learning | Digital Content Creation**
 
-Rotterdam, Netherlands · [LinkedIn](https://www.linkedin.com/in/pawel-krygowski/)
-
----
+Rotterdam, Netherlands · [LinkedIn profile](https://www.linkedin.com/in/pawel-krygowski/)
 
 ## About me
 
-I work in warehouse operations and order fulfilment in the Netherlands and completed a Full Stack Development course at Codecool in 2025. I am interested in connecting my practical logistics experience with software, data and process improvement.
+I work in warehouse operations and order fulfilment in the Netherlands and completed a Full Stack Development course at Codecool in 2025. My goal is to connect practical experience in logistics with software, data and process improvement.
 
-Alongside my work, I independently create digital media and develop skills in video production, content planning and communication.
+Alongside my work, I independently create digital media, developing skills in video production, content planning and communication.
 
 ## Technical foundation
 
@@ -23,16 +21,22 @@ Alongside my work, I independently create digital media and develop skills in vi
 | Development workflow | Git, GitHub, object-oriented programming |
 | Digital media | CapCut, OBS Studio, YouTube Studio |
 
-## Current focus
+## Learning repositories
 
-- Strengthening programming fundamentals and Git workflows
-- Exploring data analysis, automation and practical logistics applications
-- Developing English and Dutch language skills
+| Repository | Description | Status |
+| --- | --- | --- |
+| [Book Management exercise](https://github.com/pawel-krygowski/January2024_technical-starter-main-2) | ASP.NET Core MVC, C#, Entity Framework Core and SQLite; book catalogue operations | Historical learning exercise |
+| [Technical starter](https://github.com/pawel-krygowski/January2024_technical-starter) | Original MVC starter solution retained for reference | Historical starter material |
 
-## Projects
+These repositories are educational snapshots, not production applications. Future independent projects will be documented here when completed.
 
-This profile is my learning and development workspace. I will share practical projects here as I complete them, with clear documentation and examples.
+## Development priorities
 
----
+- Strengthen programming fundamentals and Git workflows
+- Develop data analysis and automation skills
+- Explore software solutions for warehouse and logistics processes
+- Continue developing English and Dutch
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/pawel-krygowski/)
+## Connect
+
+For my professional background, education and verified experience, visit my [LinkedIn profile](https://www.linkedin.com/in/pawel-krygowski/).
