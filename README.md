@@ -1,3 +1,5 @@
+![Paweł Krygowski — operations, technology and continuous improvement](./profile-banner.jpg)
+
 # Paweł Krygowski
 
 **Logistics & Warehouse Operations · Technology · Continuous Learning**
